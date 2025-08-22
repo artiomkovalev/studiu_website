@@ -16,8 +16,8 @@ export const Caption: React.FC<CaptionProps> = ({
 }) => {
 
   const styles: Record<number, string> = {
-    1: "text-2xl",
-    2: "clamp(var(--text-sm), 5vw, var(--text-xl))" // text-sm -> text-xl
+    1: "calc(var(--text-2xl)*2)",
+    2: "clamp(calc(var(--text-sm)*2), 5vw, calc(var(--text-xl)*2))" // text-sm -> text-xl
   };
 
   return (

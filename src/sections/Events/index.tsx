@@ -7,9 +7,9 @@ import { Text } from "@/shared/ui/Typography";
 const Events: FC<{}> = () => {
 
   return (
-    <section id="events" className="bg-black flex flex-1 gap-8 flex-col w-dvw mx-auto mt-12 sm:mt-24 px-3 2xl:px-0 pt-20">
-      <div className="flex flex-col mx-auto max-w-primary gap-8">
-        <div className="flex flex-wrap items-center justify-center lg:justify-between gap-5">
+    <section id="events" className="bg-black flex flex-1 gap-16 flex-col w-dvw mx-auto mt-24 sm:mt-48 px-6 2xl:px-0 pt-40">
+      <div className="flex flex-col mx-auto max-w-primary gap-16">
+        <div className="flex flex-wrap items-center justify-center lg:justify-between gap-10">
           {events.map(event => <EventCard {...event} key={event.id} />)}
         </div>
         <Button variant="white" size="full">

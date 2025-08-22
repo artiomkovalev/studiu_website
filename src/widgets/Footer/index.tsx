@@ -10,9 +10,9 @@ import Image from "next/image";
 const Footer: FC<{}> = () => {
 
   return (
-    <div className="bg-black flex justify-center items-center select-none py-10">
-      <div className="flex flex-col w-primary px-3 2xl:px-0 gap-4">
-        <div className="flex gap-4 items-center">
+    <div className="bg-black flex justify-center items-center select-none py-20">
+      <div className="flex flex-col w-primary px-6 2xl:px-0 gap-8">
+        <div className="flex gap-8 items-center">
           <Title level={2} className="text-white">Студенческий совет ИУ</Title>
           <Link href="/#">
             <FaTelegram fill='white' size="40px" />
@@ -41,7 +41,7 @@ const Footer: FC<{}> = () => {
           </div>
         </div>
         <div className="flex flex-col xl:flex-row justify-between">
-          <div className="flex flex-col sm:flex-row gap-4">
+          <div className="flex flex-col sm:flex-row gap-8">
             <Button
               variant="blue"
               size="inline"
@@ -67,7 +67,7 @@ const Footer: FC<{}> = () => {
               />
             </Button>
           </div>
-          <div className="flex gap-4 items-center justify-center mx-auto sm:mx-0 mt-4 lg:mt-0">
+          <div className="flex gap-8 items-center justify-center mx-auto sm:mx-0 mt-8 lg:mt-0">
             <Image
               src="/icons/itstech_logo.svg"
               alt="ITS Tech logo"

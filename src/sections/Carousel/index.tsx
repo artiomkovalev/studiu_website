@@ -11,13 +11,13 @@ const Carousel: FC<Props> = (props) => {
   return (
     <section
       id="carousel"
-      className='relative w-dvw h-[calc(100vh-6.25rem)] flex justify-center select-none'
+      className='relative w-full h-[calc(100dvh-(6.25rem*2))] flex justify-center select-none'
     >
       <Image
         src={props.coverUrl}
         width={1920}
         height={980}
-        className='absolute inset-0 object-cover brightness-80 h-[calc(100vh-6.25rem)]'
+        className='absolute inset-0 object-cover brightness-80 h-full'
         alt='event cover'
       />
       <div

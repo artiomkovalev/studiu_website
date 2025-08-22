@@ -13,7 +13,7 @@ const Field: FC<FieldProps> = (props) => {
     <div
       {...props}
       className={twMerge(
-        "flex flex-col sm:gap-4 max-w-85",
+        "flex flex-col sm:gap-8 max-w-170",
         props.className
       )}
     >

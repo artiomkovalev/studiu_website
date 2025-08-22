@@ -9,12 +9,12 @@ type Props = NewsItemProps;
 const NewsCard: FC<Props> = (props) => {
   
   return (
-    <div className="flex flex-col gap-4 w-full xl:max-w-150 2xl:max-w-175 mx-auto lg:mx-0">
+    <div className="flex flex-col gap-4 w-full xl:max-w-300 2xl:max-w-350 mx-auto lg:mx-0">
       <Image
         src={props.coverUrl}
         width={700}
         height={360}
-        className="object-cover rounded-2xl max-h-90 w-full"
+        className="object-cover rounded-3xl max-h-180 w-full"
         alt="news cover"
       />
       <div className="flex justify-between">

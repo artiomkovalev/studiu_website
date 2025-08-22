@@ -42,10 +42,10 @@
 }
 
 @theme {
-  --text-wh3xl: 1.75rem;
-  --text-h3xl: 2rem;
-  --text-h4xl: 2.5rem;
-  --text-h8xl: 5.625rem;
+  --text-wh3xl: calc(1.75rem*2);
+  --text-h3xl: calc(2rem*2);
+  --text-h4xl: calc(2.5rem*2);
+  --text-h8xl: calc(5.625rem*2);
   --text-wh3xl--line-height: calc(2.25/1.75);
   --text-h3xl--line-height: calc(2.25/2);
   --text-h4xl--line-height: 1;
@@ -56,7 +56,7 @@
   --color-blue-primary: #3A7FFF;
   --color-indigo-deep: #2440DE;
   --color-green-neon: #1DE474;
-  --container-primary: 90rem;
+  --container-primary: calc(90rem*2);
 }
 
 :root {
@@ -134,5 +134,24 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+html {
+  font-size: clamp(0.2rem, 0.4vw + 0.1rem, 0.6rem);
+}
+@media (max-width: 40rem) {
+  html {
+    font-size: clamp(0.2rem, 1.2vw + 0.1rem, 0.6rem);
+  }
+}
+@media (max-width: 64rem) {
+  html {
+    font-size: clamp(0.2rem, 1.2vw + 0.1rem, 0.6rem);
+  }
+}
+@media (min-width: 200rem) {
+  html {
+    font-size: clamp(0.2rem, 1.2vw + 0.1rem, 1.2rem);
   }
 }

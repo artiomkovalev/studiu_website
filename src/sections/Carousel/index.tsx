@@ -17,7 +17,7 @@ const Carousel: FC<Props> = (props) => {
         src={props.coverUrl}
         width={1920}
         height={980}
-        className='absolute inset-0 object-cover brightness-80 h-full'
+        className='absolute inset-0 object-cover brightness-80 h-full w-full'
         alt='event cover'
       />
       <div

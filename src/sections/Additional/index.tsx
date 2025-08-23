@@ -20,6 +20,7 @@ const Additional: FC<{}> = () => {
                 src={partner}
                 key={index}
                 alt="partner logo"
+                className="w-40 h-40"
               />
             ))}
           </div>

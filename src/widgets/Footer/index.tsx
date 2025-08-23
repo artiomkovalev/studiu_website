@@ -15,10 +15,10 @@ const Footer: FC<{}> = () => {
         <div className="flex gap-8 items-center">
           <Title level={2} className="text-white">Студенческий совет ИУ</Title>
           <Link href="/#">
-            <FaTelegram fill='white' size="40px" />
+            <FaTelegram fill='white' size="5rem" />
           </Link>
           <Link href="/#">
-            <FaVk fill='white' size="40px" />
+            <FaVk fill='white' size="5rem" />
           </Link>
         </div>
         <div className="flex flex-col sm:flex-row justify-between bg-black">
